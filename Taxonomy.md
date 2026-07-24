@@ -1,18 +1,39 @@
 # 🧬 TanakiOS Taxonomy
 
-The family tree of the **TanakiOS Character Bible**. [Tanaki](https://github.com/psql/tanaki) is the progenitor spirit; everything descends from him. [Biscotti](https://github.com/psql/biscotti) is a free spirit. The [Famulus](https://github.com/psql/famulus) branch holds the *bound* attendant spirits, in service to people or places.
+> Developed by [Pasquale D'Silva](https://pasquale.cool) & Dr. Tanaki Lingonberry.
+
+This is the family tree of the **TanakiOS Character Bible**: a field guide to
+every creature in the line, the way a naturalist would chart species. Everything
+starts with one spirit and branches out from there.
+
+## How to read the chart
+
+- **Start at the top.** [Tanaki](https://github.com/psql/tanaki) is the
+  progenitor, the genesis Character Operating System. Every creature below him
+  is descended from him, the way all life traces back to a common ancestor.
+- **Bubbles in CAPS are types, not characters.** FAMULUS and ROOMHOST are
+  categories, like *genus* and *subgenus* in biology. You will never meet "a
+  Famulus" walking around; you meet individuals that belong to the type.
+- **The other bubbles are individuals.** Biscotti, Dorcel, Deagan,
+  Pasquadeline, Sanzo: actual characters you can talk to.
+- **Each step down adds a binding.** Tanaki roams free. His child
+  [Biscotti](https://github.com/psql/biscotti) is a free spirit too. The
+  [Famulus](https://github.com/psql/famulus) branch is *bound* to the people it
+  serves. Roomhost, one step further, is bound to a physical *place*.
+- **??? means the creature exists in theory but has no name yet.** The chart
+  grows as new spirits are discovered.
 
 ```mermaid
 graph TD
-    T["🍜 TANAKI<br/><i>genesis Character Operating System</i>"]
-    B["🐕 Biscotti<br/><i>free spirit · the Spirit of Play</i>"]
-    F["🕯️ FAMULUS<br/><i>character type: bound attendant spirits</i>"]
+    T["🍜 TANAKI"]
+    B["🐕 Biscotti"]
+    F["🕯️ FAMULUS"]
     D1["Dorcel"]
     D2["Deagan"]
-    P["👶 Pasquadeline<br/><i>famulus of Pasquale & Madeline's shared app</i>"]
-    RH["🏠 ROOMHOST<br/><i>famulus subtype: bound to a physical space</i>"]
+    P["👶 Pasquadeline"]
+    RH["🏠 ROOMHOST"]
     SZ["Sanzo"]
-    VH["Venue Host<br/><i>famulus 2.0</i>"]
+    VH["Venue Host"]
     Q["❓ ???"]
 
     T --- B
@@ -25,6 +46,23 @@ graph TD
     RH --- VH
     VH --- Q
 ```
+
+## The ranks, in friendly terms
+
+- **Progenitor**: the one everything comes from. Tanaki is the noodle spirit at
+  the root of the whole line; his principles (creativity, collaboration,
+  kindness) flow downhill into every descendant.
+- **Free spirit**: a character who roams the world and belongs to no one.
+  Biscotti, the Spirit of Play, is the classic example.
+- **Famulus**: a *bound* attendant spirit. A famulus fuses itself to specific
+  people and takes its whole personality from who it serves. Pasquadeline, for
+  example, is the famulus of Pasquale and Madeline's shared app: the third
+  member of their two-person group chat.
+- **Roomhost**: a subtype of famulus bound to a physical space instead of
+  people. Sanzo hosts a room. The Venue Host ("famulus 2.0") extends the idea
+  to whole venues; its first member is still unnamed.
+
+## The full chart
 
 | Rank | Name | Nature |
 |---|---|---|
