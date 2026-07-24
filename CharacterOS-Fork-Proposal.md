@@ -29,14 +29,14 @@ exactly:
 
 ```mermaid
 graph TD
-    T["psql/tanaki (upstream OS)"]
-    B["psql/biscotti (fork of tanaki)"]
-    F["psql/famulus (fork of tanaki)"]
-    P["psql/pasquadeline-character (fork of famulus)"]
-    D1["psql/dorcel (fork of famulus)"]
-    D2["psql/deagan (fork of famulus)"]
-    RH["psql/roomhost (fork of famulus)"]
-    SZ["psql/sanzo (fork of roomhost)"]
+    T["psql/tanaki · upstream OS"]
+    B["psql/biscotti · fork of tanaki"]
+    F["psql/famulus · fork of tanaki"]
+    P["psql/pasquadeline-character · fork of famulus"]
+    D1["psql/dorcel · fork of famulus"]
+    D2["psql/deagan · fork of famulus"]
+    RH["psql/roomhost · fork of famulus"]
+    SZ["psql/sanzo · fork of roomhost"]
 
     T --> B
     T --> F
