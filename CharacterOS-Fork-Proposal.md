@@ -29,14 +29,14 @@ exactly:
 
 ```mermaid
 graph TD
-    T["psql/tanaki · upstream OS"]
-    B["psql/biscotti · fork of tanaki"]
-    F["psql/famulus · fork of tanaki"]
-    P["psql/pasquadeline-character · fork of famulus"]
-    D1["psql/dorcel · fork of famulus"]
-    D2["psql/deagan · fork of famulus"]
-    RH["psql/roomhost · fork of famulus"]
-    SZ["psql/sanzo · fork of roomhost"]
+    T["🍜 tanaki"]
+    B["🐕 biscotti"]
+    F["🕯️ famulus"]
+    P["👶 pasquadeline-character"]
+    D1["dorcel"]
+    D2["deagan"]
+    RH["🏠 roomhost"]
+    SZ["sanzo"]
 
     T --> B
     T --> F
@@ -47,7 +47,10 @@ graph TD
     RH --> SZ
 ```
 
-Every arrow is a real fork relationship. A *type* (famulus, roomhost) is a fork
+Read every arrow as "forks into": each bubble is a repo under the psql
+account (tanaki is the upstream; biscotti and famulus fork from tanaki;
+pasquadeline-character, dorcel, deagan, and roomhost fork from famulus; sanzo
+forks from roomhost). Every arrow is a real fork relationship. A *type* (famulus, roomhost) is a fork
 that stays abstract: it fills in the shared traits of its branch and leaves the
 individual fields open. An *individual* (biscotti, pasquadeline, sanzo) is a
 fork that fills everything in.
