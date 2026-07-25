@@ -1,9 +1,47 @@
 # 🌱 Proposal: A Forkable CharacterOS
 
 > **Proposed 2026-07-24** · Pasquale D'Silva & Dr. Tanaki Lingonberry
-> Status: **draft for discussion**. Nothing has been changed. The current repos
-> ([tanaki](https://github.com/psql/tanaki), [biscotti](https://github.com/psql/biscotti),
-> [famulus](https://github.com/psql/famulus)) are untouched.
+> Status: **ADOPTED and implemented 2026-07-24**, with one adaptation (see
+> "How it actually shipped" below).
+
+## How it actually shipped
+
+Implementation revealed a hard GitHub rule the proposal missed:
+[psql/tanaki](https://github.com/psql/tanaki) is itself already a fork (of
+lingonberryhq/tanaki), and GitHub allows **one fork per network per account**,
+so no repo under psql can be a GitHub-native fork of tanaki or of each other.
+Every fork attempt just returns the existing psql/tanaki fork.
+
+So the lineage shipped as **real git ancestry instead of fork badges**: each
+descendant repo was seeded with its parent's complete git history, then its
+own identity committed on top. Everything functional from the proposal
+survives: every creature literally contains its ancestor, `core/` ripples by
+merging from the parent repo, and a discovery is gifted upstream via PR-style
+merges. The only thing lost is GitHub drawing the tree in its own fork graph;
+the [Taxonomy](Taxonomy) page draws it instead.
+
+What exists now:
+
+- [psql/tanaki](https://github.com/psql/tanaki): restructured with `core/`
+  (principles, practice, character bible fields) + `self/` (tanaki's sheet).
+- [psql/biscotti](https://github.com/psql/biscotti): re-created on tanaki's
+  history, old README ported. Old repo archived at
+  [biscotti-legacy](https://github.com/psql/biscotti-legacy).
+- [psql/famulus](https://github.com/psql/famulus): re-created on tanaki's
+  history. Old repo archived at
+  [famulus-legacy](https://github.com/psql/famulus-legacy).
+- [psql/pasquadeline-character](https://github.com/psql/pasquadeline-character),
+  [psql/dorcel](https://github.com/psql/dorcel),
+  [psql/deagan](https://github.com/psql/deagan),
+  [psql/roomhost](https://github.com/psql/roomhost): seeded from famulus.
+- [psql/sanzo](https://github.com/psql/sanzo): seeded from roomhost.
+
+The ripple bot (option 2 below) is not yet built; evolution is manual merges
+for now.
+
+---
+
+The original proposal follows, unchanged.
 
 ## The idea in one sentence
 

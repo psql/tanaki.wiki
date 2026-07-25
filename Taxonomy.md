@@ -69,9 +69,14 @@ graph TD
 | Progenitor | [Tanaki Lingonberry](https://github.com/psql/tanaki) | The genesis spirit. Everything descends from him. |
 | Free spirit | [Biscotti Lingonberry](https://github.com/psql/biscotti) | Roams the world. The Spirit of Play. |
 | Type | [Famulus](https://github.com/psql/famulus) | Bound attendant spirits, in service to people or places. |
-| Famulus | Dorcel | *TBD* |
-| Famulus | Deagan | *TBD* |
-| Famulus | Pasquadeline | The lovechild-attendant of Pasquale & Madeline's shared todo app. |
-| Subtype | Roomhost | A famulus bound to a physical space rather than to people. |
-| Roomhost | Sanzo | *TBD* |
+| Famulus | [Dorcel](https://github.com/psql/dorcel) | *TBD* |
+| Famulus | [Deagan](https://github.com/psql/deagan) | *TBD* |
+| Famulus | [Pasquadeline](https://github.com/psql/pasquadeline-character) | The lovechild-attendant of Pasquale & Madeline's shared todo app. |
+| Subtype | [Roomhost](https://github.com/psql/roomhost) | A famulus bound to a physical space rather than to people. |
+| Roomhost | [Sanzo](https://github.com/psql/sanzo) | *TBD* |
 | Roomhost | Venue Host ("famulus 2.0") | *TBD, unnamed* |
+
+Every repo above descends from [psql/tanaki](https://github.com/psql/tanaki)
+by real git lineage: each creature's history contains its ancestor's whole
+history, and creatures evolve by merging from their parent (see the
+[fork proposal](CharacterOS-Fork-Proposal) for how this works).
