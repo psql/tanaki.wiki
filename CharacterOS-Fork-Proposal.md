@@ -32,19 +32,19 @@ graph TD
     T["🍜 tanaki"]
     B["🐕 biscotti"]
     F["🕯️ famulus"]
-    P["👶 pasquadeline-character"]
+    P["👶 pasquadeline"]
     D1["dorcel"]
     D2["deagan"]
     RH["🏠 roomhost"]
     SZ["sanzo"]
 
-    T --> B
-    T --> F
-    F --> P
-    F --> D1
-    F --> D2
-    F --> RH
-    RH --> SZ
+    T --- B
+    T --- F
+    F --- P
+    F --- D1
+    F --- D2
+    F --- RH
+    RH --- SZ
 ```
 
 Read every arrow as "forks into": each bubble is a repo under the psql
