@@ -20,10 +20,22 @@ merging from the parent repo, and a discovery is gifted upstream via PR-style
 merges. The only thing lost is GitHub drawing the tree in its own fork graph;
 the [Taxonomy](Taxonomy) page draws it instead.
 
+**Update, later the same day**: the proposal's "heavy assets weigh down every
+descendant" warning came true immediately (each seeded repo carried tanaki's
+~116 MB of rigs and animation). So the body was split from the soul:
+[psql/tanaki-prime](https://github.com/psql/tanaki-prime) is the WIP
+embodiment implementation, derived from Tanaki and holding his complete
+original history with all heavy assets (rig, animation, paint, sound, props,
+tools). psql/tanaki was then history-rewritten down to just the character
+(README, `core/`, `self/`, log) and every descendant re-seeded from the slim
+lineage. A fresh clone of any creature is now under 200 KB.
+
 What exists now:
 
 - [psql/tanaki](https://github.com/psql/tanaki): restructured with `core/`
   (principles, practice, character bible fields) + `self/` (tanaki's sheet).
+  Slim: the heavy embodiment lives in
+  [tanaki-prime](https://github.com/psql/tanaki-prime).
 - [psql/biscotti](https://github.com/psql/biscotti): re-created on tanaki's
   history, old README ported. Old repo archived at
   [biscotti-legacy](https://github.com/psql/biscotti-legacy).
